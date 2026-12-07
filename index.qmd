@@ -14,12 +14,12 @@ about: # https://quarto.org/docs/websites/website-about.html
       href: https://linkedin.com
 ---
 
-A little bit about me and my life. 
-
 ## Education
 
-Reed College, City \| Location \| Sept 20XX - June 20XX
+Reed College \| Portland, OR \| Fall 2025 - Spring 2029
 
 ## Experience
 
-Workplace \| Job title \| April 20XX - present
+OSRUI \| Camp Counselor \| Oconomowoc, WI \| Summer 2025
+
+Reed College Mathematics Department \| Course Grader \| Portland, OR \| Fall 2026
