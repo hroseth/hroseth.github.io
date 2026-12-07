@@ -11,6 +11,8 @@ website:
     right:
       - text: Home
         href: index.qmd
+      - text: Work Experience
+        href: work.qmd
     tools: 
       - icon: github
         text: Github
